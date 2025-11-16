@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f8f9fa;
+    padding: 20px;
+}
+
+#game-container {
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+.slots {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.slots span {
+    font-size: 50px;
+    margin: 0 15px;
+    padding: 15px;
+    background: #eee;
+    border-radius: 10px;
+    width: 70px;
+}
+
+button {
+    padding: 12px 22px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background: #007bff;
+    color: white;
+}
+
+button:active {
+    background: #0056b3;
+}
+
+.hidden {
+    display: none;
+}
